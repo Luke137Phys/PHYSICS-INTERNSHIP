@@ -1,0 +1,1 @@
+This repository contains the COMSOL files and final report from my internship at the Physics Department in University of Galway. The two plasmonic model have the results already within the model, however, due to size restrictions the laser model does not.
